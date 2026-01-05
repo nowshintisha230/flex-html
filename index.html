@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        .flex{
+            display: flex;
+        }
+        .flex div{
+            
+           border:2px solid tomato;
+           height:50px;
+           width:200px;
+           font-size: 3em;
+           
+        }
+        .box div{
+            font-size: 4em;
+            border: 2px solid red;
+        }
+        .box {
+            display: flex;
+            gap:20px;
+        }
+        .user{
+            display:flex;
+            justify-content: space-between;
+
+        }
+        .user div{
+            background-color: aquamarine;
+            border:3px solid red;
+            height:30px;
+            weight:30px;
+            font-size: medium;
+        }
+        .dis div{
+            border:3px solid burlywood;
+            background-color: blue;  
+        }
+        .dis{
+            display: flex;
+             flex-wrap: wrap ;
+             gap:20px;
+
+        }
+    </style>
+</head>
+<body>
+    
+<div class="flex">
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <div>4</div>
+    <div>5</div>
+    <div>6</div>
+    <div>7</div>
+    </div>
+    
+<div class="box">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+
+</div>
+
+<div class="user">
+<div class="user">1</div>
+<div class="user">2</div>
+<div class="user">3</div>
+<div class="user">4</div>
+<div class="user">5</div>
+<div class="user">6</div>
+<div class="user">7</div>
+<div class="user">8</div>
+<div class="user">9</div>
+<div class="user">10</div>
+
+</div>
+
+<div class="dis">
+    <div>display 1</div>
+    <div>display 2</div>
+    <div>display 11</div>
+    <div>display 13</div>
+    <div>display 14</div>
+    <div>display 51</div>
+    <div>display 19</div>
+    <div>display 751</div>
+    <div>display 12</div>
+    <div>display 41</div>
+    <div>display 13</div>
+    <div>display 10</div>
+    <div>display 16</div>
+    <div>display 145</div>
+    <div>display 1</div>
+    <div>display 13</div>
+    <div>display 145</div>
+    <div>display 1</div>
+    <div>display 13</div>
+    <div>display 13</div>
+    <div>display 15</div>
+    <div>display 16</div>
+    <div>display 18</div>
+    <div>display 19</div>
+
+</div>
+</main>
+</body>
+</html>
